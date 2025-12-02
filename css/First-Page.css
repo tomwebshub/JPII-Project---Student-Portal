@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #1369bf;
+    --secondary-color: #f4b41a;
+    --third-color: lightgreen;
+    --forth-color: red;
+    --light-bg: #d7d4d4;
+    --white: #ffffff;
+    --text-dark: #333;
+    --transition: all 0.3s ease;
+}
+
+body {
+    background-color: var(--light-bg);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 1rem 5%;
+    color: var(--white);
+    flex-wrap: wrap;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 100px;
+    border-radius: 100%;
+}
+
+.tit {
+    text-align: center;
+    flex-grow: 1;
+    margin: 0 1rem;
+}
+
+.tit h1 {
+    font-size: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--white);
+    margin-left: 1.5rem;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+.main-page {
+    margin-top: 150px;
+    padding: 2rem 5%;
+}
+
+.abocon, .abocons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.awo{
+    flex: 1;
+    background: var(--light-bg);
+    min-width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    transition: var(--transition);
+
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    height: 254px;
+    width: -20%;
+    position: relative;
+    overflow: hidden;
+}
+
+.container::before{
+    content:"";
+    position:absolute;
+    width: 120px;
+    height: 220%;
+    background: linear-gradient(180deg, #00b7ff, #ff30ff);
+    animation: rotate 5s linear infinite;
+}
+@keyframes rotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.container::after{
+    content:"";
+    position: absolute;
+    inset: 5px;
+    border-radius: 5px;
+    background: #ffffff;
+}
+.for{
+    position: relative;
+    z-index: 5;
+}
+.Sign{
+    position: relative;
+    z-index: 5;
+
+}
+.why-us{
+    flex: 1;
+    background: var(--light-bg);
+    min-width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    transition: var(--transition);
+
+}
+.box-section {
+    flex: 1;
+    min-width: 300px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: var(--transition);
+}
+.box-section:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+   
+.image-section{
+    flex: 1;
+    min-width: 300px;
+    min-height: 300px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: var(--transition)
+}
+.image-section:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+h2.our {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+
+.login-box h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.login-btn:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.btns {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.btns a {
+    color: var(--primary-color);
+}
+
+.list, .whyus {
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+.list i {
+    color: var(--secondary-color);
+    margin-right: 10px;
+}
+
+button.see {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button.see:hover {
+    background-color: #d49a0e;
+}
+
+.footer {
+    background-color: #1369bf;
+    color: #fff;
+    padding: 2rem 5% 1rem;
+}
+
+.footer-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-content {
+    flex: 1;
+    min-width: 200px;
+}
+.log img{
+    display: flex;
+    margin-left: 10px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links i {
+    margin-right: 10px;
+    color: var(--secondary-color);
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.fab{
+    transition: var(--transition);
+}
+.fab:hover{
+    transform: translateY(5px);
+}
+.footer-links a {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+    padding-left: 5px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 2rem;
+    border-top: 1px solid #444;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+}
+
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tit {
+        margin: 1rem 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .nav-links a {
+        margin: 0;
+        padding: 10px;
+        background-color: rgba(255,255,255,0.1);
+        border-radius: 5px;
+    }
+
+    .abocon, .abocons {
+        flex-direction: column;
+    }
+
+    .box-section {
+        width: 100%;
+    }
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JPII College - Home</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="../css/First-Page.css">
+        <link rel="stylesheet" href="../css/Registration-Form.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="#" class="logo"><img src="../Images/Logo-Image.jpg" alt="logo"></a>
+            <div class="tit">
+                <h1 class="coll">JPII COLLEGE</h1>
+                <p class="moto"><em>Fostering skill development and innovation!!</em></p>
+            </div>
+            <div class="nav-links">
+                <a href="./First-Page.html" class="active">Home</a>
+                <a href="./courses.html">Courses</a>
+                <a href="#">Admissions</a>
+                <a href="./First-Page.html">News and Events</a>
+            </div>
+        </nav>
+        <h2>Registration Form</h2>
+        <form class="form" action="#" method="POST">
+            <!--Text input-->
+            <label for="name"><strong>First Name</strong></label><br>
+            <input type="text" id="name" name="name" placeholder="Please Enter Your Name"><br>
+            <!--Text input-->
+            <label for="name"><strong>Last Name</strong></label><br>
+            <input type="text" id="name" name="name" placeholder="Please Enter Your Last Name"> <br><br>
+            <!--Email input-->
+            <label for="email"><strong>Email</strong></label><br>
+            <input type="email" id="email" name="email" placeholder="Please Enter Your Email">
+            <br>
+            <br>
+            <!--Date input-->
+            <label for="dob"><strong>Date of Birth</strong></label> <br>
+            <input type="date" id="dob" name="dob">
+            <br>
+            <br>
+            <!--Address input-->
+            <label for="--Address"><strong>Your Current Addres</strong></label><br>
+            <input type="address" id="address" name="address">
+            <br><br>
+            <!--Select dropdown-->
+            <label for="gender"><strong>Gender</strong></label><br>
+            <select id="Gender" name="Gender">
+                <option value="">--Choose Your Sex--</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <!--Radio Buttons-->
+            <h4><strong>1. In which of these courses are you enrolled in?</strong></h4>
+            <label for="courses">Web-Development</label>
+            <input type="radio" id="Web-development" name="courses" value="Web-development">
+            
+            <label for="courses">Photography</label>
+            <input type="radio" id="photography" name="courses" value="photography">
+            
+            <label for="courses">Networking</label>
+            <input type="radio" id="Networking" name="courses" value="Networking">
+            
+            <label for="courses">Videography</label>
+            <input type="radio" id="videography" name="courses" value="videography">
+            
+            <label for="courses">Music</label>
+            <input type="radio" id="music" name="courses" value="music"><br>
+            <h4><strong>2. Why did you choose this cours or what motivated you to study in this course?(Max - 500 Words)</strong></h4>
+            <label for="Response"></label>
+            <textarea id="Response" name="Response" rows="4" cols="50" placeholder="Please Write Your Response in Here."></textarea>
+            <!--Text Area-->
+            <h4><strong>3. What are your future plans after completing this course?(Max - 500 Words)</strong></h4>
+            <label for="Response"></label>
+            <textarea id="Response" name="Response" rows="4" cols="50" placeholder="Please Write Your Response in Here."></textarea>
+            <br>
+            <!--Buttons-->
+            <button class="btonn first" type="submit">Submit</button>
+            <button class="btonn second" type="Save">Save</button>
+            <button class="btonn third" type="reset">Reset</button>
+        </form>
+        <footer class="footer">
+            <div class="footer-div">
+                <div class="footer-content">
+                    <div class="footer-col">
+                        <a class="log" href="#"><img src="../Images/Logo-Image.jpg" alt="logo"></a>
+                        <h4>JPII College</h4>
+                        <p class="moto">Fostering skill development and innovation!!</p>
+                    </div>
+                </div>   
+                <div class="footer-content">
+                <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                        <li><a href="./First-Page.html"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="./courses.html"><i class="fas fa-book"></i> Our Courses</a></li>
+                        <li><a href="./Registration-Form.html"><i class="fas fa-ticket"></i> Admissions</a></li>
+                        <li><a href="#news-events"><i class="fa-solid fa-newspaper"></i> News and Events</a>
+                        </ul>
+                </div>
+                </div>
+                <div class="footer-content">
+                    <div class="footer-col">
+                        <h4>Contact Us</h4>
+                        <ul class="footer-links">
+                            <li><a href="https://maps.app.goo.gl/zgSPvDnMfgm7LJCA7" target="_blank"><i class="fas fa-map-marker-alt"></i> Piasa Cathedral Church</a></li>
+                            <li><a href="#"><i class="fas fa-phone"></i> +25111223344</a></li>
+                            <li><a href="#"><i class="fas fa-envelope"></i> info@jp2cath.edu.et</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-content">
+                    <div class="footer-col">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://web.facebook.com/p/St-John-Paul-II-JP-II-TVET-Collage-61563310756762/?_rdc=1&_rdr#" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.linkedin.com/jobs/view/system-installer-at-st-john-paul-ii-technical-and-vocational-school-4016628757/?originalSubdomain=et" target="_blan"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://t.me/jp2youthjob" target="_blank"><i class="fab fa-telegram"></i></a>
+                            <a href="https://vm.tiktok.com/ZMAnLgh6e/" target="_blank"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://www.instagram.com/reel/DQpUcTMAGVp/?igsh=MTFoZm5rZzh1M3JvcQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">© 2025 JPII College. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

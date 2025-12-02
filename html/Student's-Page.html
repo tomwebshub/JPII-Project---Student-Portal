@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Portal</title>
+        <link rel="stylesheet" href="../css/Student's-Page.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="logo">
+                    <div ><img class="logo-icon" src="../Images/Logo-Image.jpg" alt="Logo-Image"></div>
+                    <div class="logo-text">JPII College</div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Courses</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                    <li><a href="#"><i class="fas fa-chart-bar"></i> Grades</a></li>
+                    <li><a href="#"><i class="fas fa-tasks"></i> Assignments</a></li>
+                    <li><a href="#"><i class="fas fa-user-graduate"></i> Academic Advising</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </aside>
+            <!-- Main Content -->
+            <main class="main-content">
+                <!-- Top Navigation -->
+                <div class="top-nav">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="What are you looking for?">
+                    </div>
+                    <div class="nav-icons">
+                        <button class="icon-btn">
+                            <i class="far fa-bell"></i>
+                            <span class="badge">1</span>
+                        </button>
+                        <button class="icon-btn">
+                            <i class="far fa-envelope"></i>
+                        </button>
+                        <div class="profile">
+                            <div class="profile-img">CAH</div>
+                            <div>CHALTU ABEBE HAGOS</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dashboard Grid -->
+                <div class="dashboard-grid">
+                    <!-- Courses Panel -->
+                    <div class="card courses-panel">
+                        <div class="card-header">
+                            <h2 class="card-title">My Courses</h2>
+                            <a href="#" class="card-link">View All</a>
+                        </div>
+                        <div class="course-list">
+                            <div class="course-item">
+                                <div class="course-icon" style="background-color: #3b82f6;">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="course-info">
+                                    <div class="course-name">Web Designing and Development</div>
+                                    <div class="course-instructor">Ms. Tsion Bogale</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 75%; background-color: #3b82f6;"></div>
+                                    </div>
+                                    <div class="progress-text">75% Complete</div>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <div class="course-icon" style="background-color: #8b5cf6;">
+                                    <i class="fas fa-microchip"></i>
+                                </div>
+                                <div class="course-info">
+                                    <div class="course-name">Networking</div>
+                                    <div class="course-instructor">Mr. Dejenie Wekijira</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 60%; background-color: #8b5cf6;"></div>
+                                    </div>
+                                    <div class="progress-text">60% Complete</div>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <div class="course-icon" style="background-color: #10b981;">
+                                    <i class="fas fa-solar-pane"></i>
+                                </div>
+                                <div class="course-info">
+                                    <div class="course-name">Solar Installation</div>
+                                    <div class="course-instructor">Mr. Mulualem Berhe</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 40%; background-color: #10b981;"></div>
+                                    </div>
+                                    <div class="progress-text">40% Complete</div>
+                                </div>
+                            </div>
+                            <div class="course-item">
+                                <div class="course-icon" style="background-color: #f5af0c;">
+                                    <i class="fas fa-film"></i>
+                                </div>
+                                <div class="course-info">
+                                    <div class="course-name">Photo and Video Graph</div>
+                                    <div class="course-instructor">Ms. Melat Hailu</div>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 40%; background-color: #f5af0c;"></div>
+                                    </div>
+                                    <div class="progress-text">20% Complete</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Schedule Grid -->
+                    <div class="card schedule-Grid">
+                        <div class="card-header">
+                            <h2 class="card-title">Weekly Schedule</h2>
+                            <div class="schedule-nav">
+                                <button><i class="fas fa-chevron-left"></i></button>
+                                <button><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="schedule-days">
+                            <div class="day">Mon</div>
+                            <div class="day">Tue</div>
+                            <div class="day">Wed</div>
+                            <div class="day">Thu</div>
+                            <div class="day active">Fri</div>
+                            <div class="day">Sat</div>
+                            <div class="day">Sun</div>
+                        </div>
+                        <div class="schedule-events">
+                            <div class="event">
+                                <div class="event-time">9:00 AM - 10:30 AM</div>
+                                <div class="event-title">Web Designing and Development</div>
+                            </div>
+                            <div class="event">
+                                <div class="event-time">2:00 PM - 3:30 PM</div>
+                                <div class="event-title">Solar Installation</div>
+                            </div>
+                            <div class="event">
+                                <div class="event-time">4:00 PM - 6:00 PM</div>
+                                <div class="event-title">Practice- Lab</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grades & GPA Grid -->
+                    <div class="card grades-card">
+                        <div class="card-header">
+                            <h2 class="card-title">Academic Performance</h2>
+                        </div>
+                        <div class="gpa-display">
+                            <div class="gpa-value">3.75</div>
+                            <div class="gpa-label">Current GPA</div>
+                        </div>
+                        <div class="grade-list">
+                            <div class="grade-item">
+                                <div class="grade-course">Web Designing and Development</div>
+                                <div class="grade-score">A</div>
+                            </div>
+                            <div class="grade-item">
+                                <div class="grade-course">Networking</div>
+                                <div class="grade-score">B+</div>
+                            </div>
+                            <div class="grade-item">
+                                <div class="grade-course">Solar Installation</div>
+                                <div class="grade-score">A-</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Assignments Panel Grid-->
+                    <div class="card assignments-panel">
+                        <div class="card-header">
+                            <h2 class="card-title">Upcoming Assignments</h2>
+                            <a href="#" class="card-link">View All</a>
+                        </div>
+                        <div class="assignment-list">
+                            <div class="assignment-item">
+                                <div class="assignment-status status-due"></div>
+                                <div class="assignment-info">
+                                    <div class="assignment-name">Presentation on Project</div>
+                                    <div class="assignment-details">Music - Due Tomorrow</div>
+                                </div>
+                                <div class="assignment-due">Tomorrow</div>
+                            </div>
+                            <div class="assignment-item">
+                                <div class="assignment-status status-submitted"></div>
+                                <div class="assignment-info">
+                                    <div class="assignment-name">Networking</div>
+                                    <div class="assignment-details">Solar Installation - Submitted</div>
+                                </div>
+                                <div class="assignment-due">Awaiting Grade</div>
+                            </div>
+                            <div class="assignment-item">
+                                <div class="assignment-status status-graded"></div>
+                                <div class="assignment-info">
+                                    <div class="assignment-name">Lab Report</div>
+                                    <div class="assignment-details">Photo and Video graph - Graded</div>
+                                </div>
+                                <div class="assignment-due">A- (82%)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links Grid -->
+                    <div class="card quick-links">
+                        <div class="card-header">
+                            <h2 class="card-title">Quick Links</h2>
+                        </div>
+                        <div class="links-grid">
+                            <a href="#" class="link-card">
+                                <div class="link-icon"><i class="fas fa-user-plus"></i></div>
+                                <div class="link-text">Registration</div>
+                            </a>
+                            <a href="#" class="link-card">
+                                <div class="link-icon"><i class="fas fa-credit-card"></i></div>
+                                <div class="link-text">Fees & Payments</div>
+                            </a>
+                            <a href="#" class="link-card">
+                                <div class="link-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <div class="link-text">Academic Advising</div>
+                            </a>
+                            <a href="#" class="link-card">
+                                <div class="link-icon"><i class="fas fa-life-ring"></i></div>
+                                <div class="link-text">Support</div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Campus Events -->
+                    <div class="card campus-events">
+                        <div class="card-header">
+                            <h2 class="card-title">Campus Events</h2>
+                            <a href="#" class="card-link">View All</a>
+                        </div>
+                        <div class="event-list">
+                            <div class="campus-event">
+                                <div class="event-date">
+                                    <div class="event-day">15</div>
+                                    <div class="event-month">OCT</div>
+                                </div>
+                                <div class="event-details">
+                                    <div class="event-title">Career Fair 2025</div>
+                                    <div class="event-location">Auditorium</div>
+                                </div>
+                            </div>
+                            <div class="campus-event">
+                                <div class="event-date">
+                                    <div class="event-day">22</div>
+                                    <div class="event-month">OCT</div>
+                                </div>
+                                <div class="event-details">
+                                    <div class="event-title">Tech Talk: AI in Education</div>
+                                    <div class="event-location">IT, Room 09</div>
+                                </div>
+                            </div>
+                            <div class="campus-event">
+                                <div class="event-date">
+                                    <div class="event-day">28</div>
+                                    <div class="event-month">OCT</div>
+                                </div>
+                                <div class="event-details">
+                                    <div class="event-title">Bringing web ideas into life</div>
+                                    <div class="event-location">IR, Room 08</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- To-Do List -->
+                    <div class="card todo-panel">
+                        <div class="card-header">
+                            <h2 class="card-title">To-Do List</h2>
+                        </div>
+                        <div class="todo-input">
+                            <input type="text" placeholder="Add a new task...">
+                            <button><i class="fas fa-plus"></i></button>
+                        </div>
+                        <div class="todo-list">
+                            <div class="todo-item">
+                                <input type="checkbox">
+                                <div class="todo-text">Finalize my web Project</div>
+                                <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                            <div class="todo-item">
+                                <input type="checkbox">
+                                <div class="todo-text">Video Editing</div>
+                                <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                            <div class="todo-item completed">
+                                <input type="checkbox" checked>
+                                <div class="todo-text">Solar Intallation Project</div>
+                                <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Contact Instructors-->
+                    <div class="card Contact">
+                        <div class="card-header">
+                            <h2 class="card-title">Contact Your Instructors</h2>
+                            <a href="#" class="card-link">View All</a>
+                        </div>
+                        <div class="card instructor">
+                            <h3 class="headin">Ms. Tsion Bogale</h3>
+                            <h5 class="headin">Tele: +251900000000</h5>
+                            <h5 class="headin">Email: tsion@example.com</h5>
+                        </div>
+                        <div class="card instructor">
+                            <h3 class="headin">Mr. Dejenie Wekijira</h3>
+                            <h5 class="headin">Tele: +251911111111</h5>
+                            <h5 class="headin">Email: Dejenie@example.com</h5>
+                        </div>
+                        <div class="card instructor">
+                            <h3 class="headin">Mr. Mulualem Berhe</h3>
+                            <h5 class="headin">Tele: +251922222222</h5>
+                            <h5 class="headin">Email: mulualem@example.com</h5>
+                        </div>
+                    </div>
+                    <!--Rules and Regulations-->
+                    <div class="card rules">
+                        <h3>TEN Golden Rules and Regulations</h3>
+                        <ol>
+                            <li><strong>Respect All Spaces:</strong> Treat every classroom, lab, studio, and common area as a professional workspace.</li>
+                            <li><strong>Equipment with Care:</strong> Specialized tools—from mixing consoles and cameras to networking switches and computers—are shared professional instruments.</li>
+                            <li><strong>Adhere to Digital Citizenship:</strong> Utilize the school’s network and systems ethically and responsibly.</li>
+                            <li><strong>Practice Professional Presence:</strong> Arrive on time for classes, meetings, and scheduled lab sessions.</li>
+                            <li><strong>Clean Up Your Station:</strong> Whether you are finished editing video, soldering a network cable, or testing code, leave your specific workstation cleaner than you found it.</li>
+                            <li><strong>Collaborate Respectfully:</strong> Treat every peer, instructor, and staff member with courtesy, promoting an inclusive and supportive learning environment.</li>
+                            <li><strong>Follow Software Licensing and IP Rules:</strong> Use only authorized and licensed software on school computers.</li>
+                            <li><strong>Minimize Waste and Conserve Resources:</strong> Be mindful of paper usage, energy consumption, and disposal of electronic waste.</li>
+                            <li><strong>Prohibit Unauthorized Modifications:</strong> Do not install unauthorized software, alter hardware configurations, or modify network settings on school equipment. </li>
+                            <li><strong>Be Accountable and Responsible:</strong> Take ownership of your actions and your environment. </li>
+                        </ol>
+                        <h5>Download The Golden Rules below</h5>
+                        <div class="file-icon" style="background-color: #339cec;">
+                        <a href="../pdf-files/College-Rules.pdf" target="_blank"><i class="fa-solid fa-download"></i></a>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+</html>
